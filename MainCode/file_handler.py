@@ -1,29 +1,31 @@
+from pathlib import Path
+import logging
+
 import gdown
 import numpy as np
 import pandas as pd
-from pathlib import Path
 
 
-def dowload_file():
+logger = logging.getLogger(__name__)
+
+
+def download_file():
     file_path = Path(__file__).with_name("athens.csv")
-    downloaded_path = gdown.download(
+    file = gdown.download(
         id="1jGSfgPkq_D144PdLDtfLVz7W6VXONWwu",
         output=str(file_path),
-        quiet=False,
+        quiet=True,
     )
-    if downloaded_path is None:
+    if file is None:
         raise RuntimeError(
             "Could not download athens.csv. Check that the Google Drive file "
             "is shared with anyone who has the link."
         )
-    try:
-        return main(downloaded_path)
-    except NameError:
-        return downloaded_path
+    return file
 
 
-def download_file():
-    return dowload_file()
+def dowload_file():
+    return download_file()
 
 
 def load_data(file_path, date_col="Date"):
