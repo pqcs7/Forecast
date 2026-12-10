@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+MainCode/forecast.log
+MainCode/forecast.csv
+MainCode/plots/
+MainCode/artifacts/
