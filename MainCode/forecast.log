@@ -1,0 +1,73 @@
+2026-12-07 20:48:11,923 INFO __main__: Total rows: 5068, Train: 3607, Test: 730, Val: 731
+2026-12-07 20:48:11,923 INFO scalers: Using default scaler for temp: PowerTransformer (Yeo-Johnson)
+2026-12-07 20:48:11,923 INFO scalers: Using default scaler for rh: QuantileTransformer (uniform)
+2026-12-07 20:48:11,924 INFO scalers: Using default scaler for prs: QuantileTransformer (normal)
+2026-12-07 20:48:11,924 INFO scalers: Using default scaler for rain: log1p + MinMaxScaler
+2026-12-07 20:48:11,924 INFO scalers: Using default scaler for wind: RobustScaler
+2026-12-07 20:48:12,366 WARNING tensorflow: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-12-07 20:48:50,350 INFO __main__: Test MAE per variable:
+2026-12-07 20:48:50,350 INFO __main__:   T_mean: 0.1566
+2026-12-07 20:48:50,350 INFO __main__:   T_max: 0.1959
+2026-12-07 20:48:50,350 INFO __main__:   T_min: 0.1754
+2026-12-07 20:48:50,350 INFO __main__:   RH_mean: 0.1258
+2026-12-07 20:48:50,350 INFO __main__:   RH_max: 0.1324
+2026-12-07 20:48:50,350 INFO __main__:   RH_min: 0.1434
+2026-12-07 20:48:50,350 INFO __main__:   Prs_mean: 0.3326
+2026-12-07 20:48:50,350 INFO __main__:   Prs_max: 0.3395
+2026-12-07 20:48:50,350 INFO __main__:   Prs_min: 0.3579
+2026-12-07 20:48:50,350 INFO __main__:   Ac_R: 0.0939
+2026-12-07 20:48:50,350 INFO __main__:   WS_mean: 0.4835
+2026-12-07 20:48:50,350 INFO __main__:   WG: 0.4719
+2026-12-07 20:48:50,350 INFO __main__:   DWD_sin: 0.5200
+2026-12-07 20:48:50,350 INFO __main__:   DWD_cos: 0.5622
+2026-12-07 20:48:50,350 INFO __main__: Total MAE (test): 0.2922
+2026-12-10 10:28:57,727 WARNING file_handler: Dropped 45 of 5113 rows with missing values
+2026-12-10 10:28:57,735 INFO __main__: Total rows: 5068, Train: 3607, Val: 731, Test: 730
+2026-12-10 10:31:45,967 INFO scalers: Scaler for temp: PowerTransformer (Yeo-Johnson)
+2026-12-10 10:31:48,359 INFO scalers: Scaler for rh: MinMaxScaler
+2026-12-10 10:31:49,311 INFO scalers: Scaler for prs: PowerTransformer (Yeo-Johnson)
+2026-12-10 10:31:50,455 INFO scalers: Scaler for rain: MinMaxScaler
+2026-12-10 10:31:52,679 INFO scalers: Scaler for wind: PowerTransformer (Yeo-Johnson)
+2026-12-10 10:31:53,085 WARNING tensorflow: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-12-10 10:32:21,451 INFO model_io: Model artifacts saved to C:\Users\colin\GitHub\Forecast\MainCode\artifacts
+2026-12-10 10:32:24,879 INFO __main__: Test metrics per variable (physical units):
+2026-12-10 10:32:24,880 INFO __main__:   T_mean: MAE=1.3600 MSE=2.9504
+2026-12-10 10:32:24,880 INFO __main__:   T_max: MAE=1.6941 MSE=4.5216
+2026-12-10 10:32:24,880 INFO __main__:   T_min: MAE=1.3220 MSE=2.7874
+2026-12-10 10:32:24,880 INFO __main__:   RH_mean: MAE=6.0737 MSE=62.1923
+2026-12-10 10:32:24,880 INFO __main__:   RH_max: MAE=6.6145 MSE=70.7881
+2026-12-10 10:32:24,880 INFO __main__:   RH_min: MAE=7.5773 MSE=90.6954
+2026-12-10 10:32:24,880 INFO __main__:   Prs_mean: MAE=10.8118 MSE=116.9074
+2026-12-10 10:32:24,880 INFO __main__:   Prs_max: MAE=inf MSE=inf
+2026-12-10 10:32:24,880 INFO __main__:   Prs_min: MAE=1012.2354 MSE=1024656.5415
+2026-12-10 10:32:24,880 INFO __main__:   Ac_R: MAE=3.2555 MSE=27.2691
+2026-12-10 10:32:24,880 INFO __main__:   WS_mean: MAE=1.8334 MSE=5.9573
+2026-12-10 10:32:24,880 INFO __main__:   WG: MAE=7.0235 MSE=77.9194
+2026-12-10 10:32:24,880 INFO __main__:   DWD_sin: MAE=0.5320 MSE=0.3559
+2026-12-10 10:32:24,880 INFO __main__:   DWD_cos: MAE=0.5630 MSE=0.4650
+2026-12-10 10:32:43,395 INFO __main__: Forecast saved to C:\Users\colin\GitHub\Forecast\MainCode\forecast.csv
+2026-12-10 12:22:43,174 WARNING file_handler: Dropped 45 of 5113 rows with missing values
+2026-12-10 12:22:43,179 INFO __main__: Total rows: 5068, Train: 3607, Val: 731, Test: 730
+2026-12-10 12:22:45,163 INFO scalers: Scaler for temp: MinMaxScaler
+2026-12-10 12:22:46,018 INFO scalers: Scaler for rh: MinMaxScaler
+2026-12-10 12:22:46,674 INFO scalers: Scaler for prs: QuantileTransformer (normal)
+2026-12-10 12:22:47,338 INFO scalers: Scaler for rain: PowerTransformer (Yeo-Johnson)
+2026-12-10 12:22:48,267 INFO scalers: Scaler for wind: QuantileTransformer (normal)
+2026-12-10 12:22:48,458 WARNING tensorflow: TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-12-10 12:23:22,946 INFO model_io: Model artifacts saved to C:\Users\colin\GitHub\Forecast\MainCode\artifacts
+2026-12-10 12:24:54,353 INFO __main__: Test metrics per variable (physical units):
+2026-12-10 12:24:54,353 INFO __main__:   T_mean: MAE=2.6817 MSE=11.5105
+2026-12-10 12:24:54,353 INFO __main__:   T_max: MAE=3.0960 MSE=15.2409
+2026-12-10 12:24:54,353 INFO __main__:   T_min: MAE=3.0467 MSE=14.3808
+2026-12-10 12:24:54,353 INFO __main__:   RH_mean: MAE=7.1758 MSE=77.8745
+2026-12-10 12:24:54,353 INFO __main__:   RH_max: MAE=7.1973 MSE=78.4718
+2026-12-10 12:24:54,353 INFO __main__:   RH_min: MAE=6.9238 MSE=77.7113
+2026-12-10 12:24:54,353 INFO __main__:   Prs_mean: MAE=2.1628 MSE=8.6998
+2026-12-10 12:24:54,353 INFO __main__:   Prs_max: MAE=2.1043 MSE=8.1892
+2026-12-10 12:24:54,353 INFO __main__:   Prs_min: MAE=2.3454 MSE=10.9747
+2026-12-10 12:24:54,353 INFO __main__:   Ac_R: MAE=0.7927 MSE=17.4895
+2026-12-10 12:24:54,353 INFO __main__:   WS_mean: MAE=1.7769 MSE=6.3926
+2026-12-10 12:24:54,354 INFO __main__:   WG: MAE=6.8946 MSE=79.5946
+2026-12-10 12:24:54,354 INFO __main__:   DWD_sin: MAE=0.5247 MSE=0.3640
+2026-12-10 12:24:54,354 INFO __main__:   DWD_cos: MAE=0.5823 MSE=0.4898
+2026-12-10 12:25:07,172 INFO __main__: Forecast saved to C:\Users\colin\GitHub\Forecast\MainCode\forecast.csv

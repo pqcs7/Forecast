@@ -1,0 +1,48 @@
+{
+  "columns": [
+    "T_mean",
+    "T_max",
+    "T_min",
+    "RH_mean",
+    "RH_max",
+    "RH_min",
+    "Prs_mean",
+    "Prs_max",
+    "Prs_min",
+    "Ac_R",
+    "WS_mean",
+    "WG",
+    "DWD_sin",
+    "DWD_cos"
+  ],
+  "look_back": 21,
+  "groups": {
+    "temp": [
+      "T_mean",
+      "T_max",
+      "T_min"
+    ],
+    "rh": [
+      "RH_mean",
+      "RH_max",
+      "RH_min"
+    ],
+    "prs": [
+      "Prs_mean",
+      "Prs_max",
+      "Prs_min"
+    ],
+    "wind": [
+      "WS_mean",
+      "WG"
+    ],
+    "rain": "Ac_R"
+  },
+  "trained_at": "2026-12-10T10:23:22.941820+00:00",
+  "library_versions": {
+    "tensorflow": "2.21.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  }
+}

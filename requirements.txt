@@ -1,0 +1,7 @@
+gdown
+joblib
+matplotlib
+numpy
+pandas
+scikit-learn
+tensorflow
